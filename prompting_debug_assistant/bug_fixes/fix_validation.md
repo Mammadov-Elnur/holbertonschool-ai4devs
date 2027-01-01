@@ -1,20 +1,15 @@
 ## Bug 1 – bug1_fixed.py
+**Test Command**: `python3 bug1_fixed.py`  
 **Input**: `a = 5, b = 4`  
 **Expected Output**: `31`  
-**Actual Output**: `31` ✅
+**Actual Output**: `31` ✅  
+**Validation Notes**: Ran the script without errors; `sum(c, d)` now receives both required arguments and prints the correct total (`9 + 22 = 31`).
 
 ## Bug 2 – bug2_fixed.js
+**Test Command**: `node bug2_fixed.js`  
 **Input**: `age = 15`  
-**Expected Output**: Prints `"I guess you are under 18, so u can't buy it yet. It is not allowed"` and sets `allowed = false`.  
-**Actual Output**: Prints `"I guess you are under 18, so u can't buy it yet. It is not allowed"` and sets `allowed = false`. ✅
-
-## Bug 3 – bug3_fixed.py
-**Input**: `a = 5, b = 4`  
-**Expected Output**: `31`  
-**Actual Output**: `31` ✅
-
-## Bug 4 – bug4_fixed.java
-**Input**: `scores = {80, 90, 75, 100, 85}`  
-**Expected Output**: `Average score: 86.0`  
-**Actual Output**: `Average score: 86.0` ✅  
-**Notes**: Renamed class from `bug4` to `bug4_fixed` to match the filename and allow compilation.
+**Expected Output**:
+```text
+This is you age 15 let's see can you buy an alcohol or not
+Now you will go through a check
+I guess you are under 18, so u can't buy it yet. It is not allowed
